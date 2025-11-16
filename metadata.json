@@ -1,0 +1,7 @@
+{
+  "name": "Bayt - Modern Home Rentals",
+  "description": "A sleek, modern web application for finding and listing property rentals. It features advanced filtering, a clean user interface, and detailed property views, designed to streamline the rental search experience for both tenants and owners.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
